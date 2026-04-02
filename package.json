@@ -1,0 +1,11 @@
+{
+  "name": "finance",
+  "version": "1.0.0",
+  "description": "create backend for finance tracking app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Aryan Narvar",
+  "license": "ISC"
+}
